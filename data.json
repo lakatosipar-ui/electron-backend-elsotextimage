@@ -1,5 +1,13 @@
 {
-  "password": "$2b$10$7foCU83dlTNOHjYnfLZ9UepJJGkxUl3FYy8YzQm9v8KB4x0ko/S3G",
-  "text": "",
-  "images": []
+  "password": "$2b$10$KlZTff.G/Cqr2qvt8cmDl.9bVrXfehCrUhbIPtVWeYeiGbRbWkmM2",
+  "text": "csak a kép feltoltese gomb utan engedi a szoveget beirni engedtecsakugy\n\nalt-TAB után vagy a foto kattintása után fax a gépemen fut a netes backened\nfax ugyisszar hogy kicserélte a main.js-t",
+  "images": [
+    "/images/1764900611961-588734900.png",
+    "/images/1764900629925-347425291.png",
+    "/images/1764901262250-84989292.png",
+    "/images/1764901551126-885364853.png",
+    "/images/1764902012928-363132795.png",
+    "/images/1764939072121-226322172.png",
+    "/images/1764939262092-240132422.png"
+  ]
 }
